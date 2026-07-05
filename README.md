@@ -16,5 +16,7 @@ cp python.mk ~/code/personal/new-project/Makefile
 
 - **`python.mk`** — venv install, `ruff format`/`ruff check`, `pytest`, and an
   optional `uvicorn` run target.
-- **`tex.mk`** — single-document `latexmk` build with a `clean`/`clean-all`
-  target set for LaTeX build artifacts.
+- **`tex.mk`** — single-document LaTeX build with `quick` (fast single-pass
+  draft compile) and `build` (full `latexmk` build with
+  references/bibliography/index resolved) targets, plus a `clean`/`clean-all`
+  target set for build artifacts.
